@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (cep.length !== 8) return alert("CEP inválido. Digite 8 números.");
 
     try {
-      const resposta = await fetch("https://viacep.com.br/ws/${cep}/json/");
+      const resposta = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
       const dados = await resposta.json();
 
       if (dados.erro) {
